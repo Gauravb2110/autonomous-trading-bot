@@ -1,0 +1,19 @@
+{
+  "agent_id": "paperclip-trading-bot-01",
+  "name": "Autonomous Multi-Agent Stock Trader",
+  "version": "1.0.0",
+  "description": "Multi-agent LLM trading bot using OpenBB market data and Paperclip governance",
+  "governance": {
+    "organization": "Quantitative Research",
+    "role": "Autonomous Portfolio Manager",
+    "max_cost_per_run_usd": 0.50,
+    "max_daily_budget_usd": 5.00,
+    "schedule_cron": "0 9 * * 1-5"
+  },
+  "default_watchlist": ["AAPL", "NVDA", "TSLA", "MSFT", "GOOGL"],
+  "trading_params": {
+    "mode": "paper",
+    "portfolio_balance": 100000.0,
+    "max_risk_per_trade_pct": 2.0
+  }
+}

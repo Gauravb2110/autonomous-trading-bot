@@ -1,0 +1,1126 @@
+[
+  {
+    "session_id": "session_20260905_134947",
+    "timestamp": "2026-09-05T13:49:52.584758",
+    "elapsed_seconds": 5.54,
+    "watchlist": [
+      "AAPL",
+      "NVDA"
+    ],
+    "total_evaluated": 2,
+    "trades_generated": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 37.6,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 29.16,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "all_results": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 37.6,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 29.16,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "paperclip_governance": {
+      "max_cost_budget": 0.5,
+      "estimated_actual_cost": 0.01,
+      "budget_status": "WITHIN_LIMITS"
+    }
+  },
+  {
+    "session_id": "session_20260905_135404",
+    "timestamp": "2026-09-05T13:54:14.278393",
+    "elapsed_seconds": 9.5,
+    "watchlist": [
+      "AAPL",
+      "NVDA",
+      "TSLA",
+      "MSFT",
+      "GOOGL"
+    ],
+    "total_evaluated": 5,
+    "trades_generated": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 37.6,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 29.16,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "MSFT",
+        "timestamp": null,
+        "current_price": 499.7,
+        "action": "BUY",
+        "shares": 20,
+        "allocated_capital": 9994.0,
+        "confidence_score": 0.34,
+        "stop_loss_price": 474.71,
+        "take_profit_price": 549.67,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score 20/100. Price ($499.7) is above 50-day SMA ($443.56) and 200-day SMA ($429.37) -> Strong Uptrend MACD line (15.48) is below Signal line (17.84) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 34.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=20, Allocated=$9994.0 (10.0% of portfolio), StopLoss=$474.71, Target=$549.67."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 34.0
+        },
+        "market_data_summary": {
+          "rsi_14": 62.82,
+          "sma_50": 443.56,
+          "pe_ratio": 28.41,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "GOOGL",
+        "timestamp": null,
+        "current_price": 338.46,
+        "action": "BUY",
+        "shares": 29,
+        "allocated_capital": 9815.34,
+        "confidence_score": 0.32,
+        "stop_loss_price": 321.54,
+        "take_profit_price": 372.31,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. MACD line (-2.96) is below Signal line (-2.59) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 32.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=29, Allocated=$9815.34 (9.8% of portfolio), StopLoss=$321.54, Target=$372.31."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 32.0
+        },
+        "market_data_summary": {
+          "rsi_14": 44.5,
+          "sma_50": 348.35,
+          "pe_ratio": 16.98,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "all_results": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 37.6,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 29.16,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "TSLA",
+        "timestamp": null,
+        "current_price": 354.08,
+        "action": "HOLD",
+        "shares": 0,
+        "allocated_capital": 0.0,
+        "confidence_score": 0.02,
+        "stop_loss_price": 0.0,
+        "take_profit_price": 0.0,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. Price ($354.08) is below Moving Averages -> Downtrend MACD line (3.66) is above Signal line (0.73) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (NEUTRAL): Score 15/100. Elevated P/E ratio of 343.77 -> High growth expectations or overvalued Strong quarterly revenue growth of 25.5%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (MIXED_NEUTRAL): Aggregate Score -2.0/100. Bull Case points: 0. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check: Hold signal triggered. Signal strength does not cross threshold (\u00b120)."
+        },
+        "debate_details": {
+          "bull_case": [
+            "No strong bullish drivers identified."
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": -2.0
+        },
+        "market_data_summary": {
+          "rsi_14": 54.97,
+          "sma_50": 357.95,
+          "pe_ratio": 343.77,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "MSFT",
+        "timestamp": null,
+        "current_price": 499.7,
+        "action": "BUY",
+        "shares": 20,
+        "allocated_capital": 9994.0,
+        "confidence_score": 0.34,
+        "stop_loss_price": 474.71,
+        "take_profit_price": 549.67,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score 20/100. Price ($499.7) is above 50-day SMA ($443.56) and 200-day SMA ($429.37) -> Strong Uptrend MACD line (15.48) is below Signal line (17.84) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 34.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=20, Allocated=$9994.0 (10.0% of portfolio), StopLoss=$474.71, Target=$549.67."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 34.0
+        },
+        "market_data_summary": {
+          "rsi_14": 62.82,
+          "sma_50": 443.56,
+          "pe_ratio": 28.41,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "GOOGL",
+        "timestamp": null,
+        "current_price": 338.46,
+        "action": "BUY",
+        "shares": 29,
+        "allocated_capital": 9815.34,
+        "confidence_score": 0.32,
+        "stop_loss_price": 321.54,
+        "take_profit_price": 372.31,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. MACD line (-2.96) is below Signal line (-2.59) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 32.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=29, Allocated=$9815.34 (9.8% of portfolio), StopLoss=$321.54, Target=$372.31."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 32.0
+        },
+        "market_data_summary": {
+          "rsi_14": 44.5,
+          "sma_50": 348.35,
+          "pe_ratio": 16.98,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "paperclip_governance": {
+      "max_cost_budget": 0.5,
+      "estimated_actual_cost": 0.025,
+      "budget_status": "WITHIN_LIMITS"
+    }
+  },
+  {
+    "session_id": "session_20260905_142200",
+    "timestamp": "2026-09-05T14:22:22.305391",
+    "elapsed_seconds": 21.86,
+    "watchlist": [
+      "AAPL",
+      "NVDA",
+      "TSLA",
+      "MSFT",
+      "GOOGL"
+    ],
+    "total_evaluated": 5,
+    "trades_generated": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 37.6,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 28.9,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "MSFT",
+        "timestamp": null,
+        "current_price": 499.7,
+        "action": "BUY",
+        "shares": 20,
+        "allocated_capital": 9994.0,
+        "confidence_score": 0.34,
+        "stop_loss_price": 474.71,
+        "take_profit_price": 549.67,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score 20/100. Price ($499.7) is above 50-day SMA ($443.56) and 200-day SMA ($429.37) -> Strong Uptrend MACD line (15.48) is below Signal line (17.84) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 34.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=20, Allocated=$9994.0 (10.0% of portfolio), StopLoss=$474.71, Target=$549.67."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 34.0
+        },
+        "market_data_summary": {
+          "rsi_14": 62.82,
+          "sma_50": 443.56,
+          "pe_ratio": 28.41,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "GOOGL",
+        "timestamp": null,
+        "current_price": 338.46,
+        "action": "BUY",
+        "shares": 29,
+        "allocated_capital": 9815.34,
+        "confidence_score": 0.32,
+        "stop_loss_price": 321.54,
+        "take_profit_price": 372.31,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. MACD line (-2.96) is below Signal line (-2.59) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 32.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=29, Allocated=$9815.34 (9.8% of portfolio), StopLoss=$321.54, Target=$372.31."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 32.0
+        },
+        "market_data_summary": {
+          "rsi_14": 44.5,
+          "sma_50": 348.35,
+          "pe_ratio": 16.98,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "all_results": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 37.6,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 28.9,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "TSLA",
+        "timestamp": null,
+        "current_price": 354.08,
+        "action": "HOLD",
+        "shares": 0,
+        "allocated_capital": 0.0,
+        "confidence_score": 0.02,
+        "stop_loss_price": 0.0,
+        "take_profit_price": 0.0,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. Price ($354.08) is below Moving Averages -> Downtrend MACD line (3.66) is above Signal line (0.73) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (NEUTRAL): Score 15/100. Elevated P/E ratio of 343.77 -> High growth expectations or overvalued Strong quarterly revenue growth of 25.5%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (MIXED_NEUTRAL): Aggregate Score -2.0/100. Bull Case points: 0. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check: Hold signal triggered. Signal strength does not cross threshold (\u00b120)."
+        },
+        "debate_details": {
+          "bull_case": [
+            "No strong bullish drivers identified."
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": -2.0
+        },
+        "market_data_summary": {
+          "rsi_14": 54.97,
+          "sma_50": 357.95,
+          "pe_ratio": 343.77,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "MSFT",
+        "timestamp": null,
+        "current_price": 499.7,
+        "action": "BUY",
+        "shares": 20,
+        "allocated_capital": 9994.0,
+        "confidence_score": 0.34,
+        "stop_loss_price": 474.71,
+        "take_profit_price": 549.67,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score 20/100. Price ($499.7) is above 50-day SMA ($443.56) and 200-day SMA ($429.37) -> Strong Uptrend MACD line (15.48) is below Signal line (17.84) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 34.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=20, Allocated=$9994.0 (10.0% of portfolio), StopLoss=$474.71, Target=$549.67."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 34.0
+        },
+        "market_data_summary": {
+          "rsi_14": 62.82,
+          "sma_50": 443.56,
+          "pe_ratio": 28.41,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "GOOGL",
+        "timestamp": null,
+        "current_price": 338.46,
+        "action": "BUY",
+        "shares": 29,
+        "allocated_capital": 9815.34,
+        "confidence_score": 0.32,
+        "stop_loss_price": 321.54,
+        "take_profit_price": 372.31,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. MACD line (-2.96) is below Signal line (-2.59) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 32.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=29, Allocated=$9815.34 (9.8% of portfolio), StopLoss=$321.54, Target=$372.31."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 32.0
+        },
+        "market_data_summary": {
+          "rsi_14": 44.5,
+          "sma_50": 348.35,
+          "pe_ratio": 16.98,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "paperclip_governance": {
+      "max_cost_budget": 0.5,
+      "estimated_actual_cost": 0.025,
+      "budget_status": "WITHIN_LIMITS"
+    }
+  },
+  {
+    "session_id": "session_20260905_150007",
+    "timestamp": "2026-09-05T15:00:11.930367",
+    "elapsed_seconds": 4.64,
+    "watchlist": [
+      "AAPL",
+      "NVDA",
+      "TSLA",
+      "MSFT",
+      "GOOGL"
+    ],
+    "total_evaluated": 5,
+    "trades_generated": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 36.65,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 28.9,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "MSFT",
+        "timestamp": null,
+        "current_price": 499.7,
+        "action": "BUY",
+        "shares": 20,
+        "allocated_capital": 9994.0,
+        "confidence_score": 0.34,
+        "stop_loss_price": 474.71,
+        "take_profit_price": 549.67,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score 20/100. Price ($499.7) is above 50-day SMA ($443.56) and 200-day SMA ($429.37) -> Strong Uptrend MACD line (15.48) is below Signal line (17.84) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 34.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=20, Allocated=$9994.0 (10.0% of portfolio), StopLoss=$474.71, Target=$549.67."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 34.0
+        },
+        "market_data_summary": {
+          "rsi_14": 62.82,
+          "sma_50": 443.56,
+          "pe_ratio": 28.41,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "GOOGL",
+        "timestamp": null,
+        "current_price": 338.46,
+        "action": "BUY",
+        "shares": 29,
+        "allocated_capital": 9815.34,
+        "confidence_score": 0.32,
+        "stop_loss_price": 321.54,
+        "take_profit_price": 372.31,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. MACD line (-2.96) is below Signal line (-2.59) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 32.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=29, Allocated=$9815.34 (9.8% of portfolio), StopLoss=$321.54, Target=$372.31."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 32.0
+        },
+        "market_data_summary": {
+          "rsi_14": 44.5,
+          "sma_50": 348.35,
+          "pe_ratio": 16.98,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "all_results": [
+      {
+        "symbol": "AAPL",
+        "timestamp": null,
+        "current_price": 319.97,
+        "action": "BUY",
+        "shares": 31,
+        "allocated_capital": 9919.07,
+        "confidence_score": 0.5,
+        "stop_loss_price": 303.97,
+        "take_profit_price": 351.97,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=31, Allocated=$9919.07 (9.9% of portfolio), StopLoss=$303.97, Target=$351.97."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($319.97) is above 50-day SMA ($314.99) and 200-day SMA ($283.44) -> Strong Uptrend MACD line (2.64) is above Signal line (1.09) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 16.4% Healthy profit margin of 27.62%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 63.63,
+          "sma_50": 314.99,
+          "pe_ratio": 36.65,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "timestamp": null,
+        "current_price": 230.36,
+        "action": "BUY",
+        "shares": 43,
+        "allocated_capital": 9905.48,
+        "confidence_score": 0.5,
+        "stop_loss_price": 218.84,
+        "take_profit_price": 253.4,
+        "rationale": {
+          "technical_summary": "Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 50.0/100. Bull Case points: 2. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=43, Allocated=$9905.48 (9.9% of portfolio), StopLoss=$218.84, Target=$253.4."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Technical: Technical Assessment (BULLISH): Score 60/100. Price ($230.36) is above 50-day SMA ($210.57) and 200-day SMA ($196.53) -> Strong Uptrend MACD line (3.83) is above Signal line (3.0) -> Bullish Momentum",
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 105.9% Healthy profit margin of 63.66%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 50.0
+        },
+        "market_data_summary": {
+          "rsi_14": 53.68,
+          "sma_50": 210.57,
+          "pe_ratio": 28.9,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "TSLA",
+        "timestamp": null,
+        "current_price": 354.08,
+        "action": "HOLD",
+        "shares": 0,
+        "allocated_capital": 0.0,
+        "confidence_score": 0.02,
+        "stop_loss_price": 0.0,
+        "take_profit_price": 0.0,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. Price ($354.08) is below Moving Averages -> Downtrend MACD line (3.66) is above Signal line (0.73) -> Bullish Momentum",
+          "fundamental_summary": "Fundamental Assessment (NEUTRAL): Score 15/100. Elevated P/E ratio of 343.77 -> High growth expectations or overvalued Strong quarterly revenue growth of 25.5%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (MIXED_NEUTRAL): Aggregate Score -2.0/100. Bull Case points: 0. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check: Hold signal triggered. Signal strength does not cross threshold (\u00b120)."
+        },
+        "debate_details": {
+          "bull_case": [
+            "No strong bullish drivers identified."
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": -2.0
+        },
+        "market_data_summary": {
+          "rsi_14": 54.97,
+          "sma_50": 357.95,
+          "pe_ratio": 343.77,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "MSFT",
+        "timestamp": null,
+        "current_price": 499.7,
+        "action": "BUY",
+        "shares": 20,
+        "allocated_capital": 9994.0,
+        "confidence_score": 0.34,
+        "stop_loss_price": 474.71,
+        "take_profit_price": 549.67,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score 20/100. Price ($499.7) is above 50-day SMA ($443.56) and 200-day SMA ($429.37) -> Strong Uptrend MACD line (15.48) is below Signal line (17.84) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 34.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=20, Allocated=$9994.0 (10.0% of portfolio), StopLoss=$474.71, Target=$549.67."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 65/100. Strong quarterly revenue growth of 17.7% Healthy profit margin of 40.3%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 34.0
+        },
+        "market_data_summary": {
+          "rsi_14": 62.82,
+          "sma_50": 443.56,
+          "pe_ratio": 28.41,
+          "data_source": "yfinance fallback engine"
+        }
+      },
+      {
+        "symbol": "GOOGL",
+        "timestamp": null,
+        "current_price": 338.46,
+        "action": "BUY",
+        "shares": 29,
+        "allocated_capital": 9815.34,
+        "confidence_score": 0.32,
+        "stop_loss_price": 321.54,
+        "take_profit_price": 372.31,
+        "rationale": {
+          "technical_summary": "Technical Assessment (NEUTRAL): Score -20/100. MACD line (-2.96) is below Signal line (-2.59) -> Bearish Momentum",
+          "fundamental_summary": "Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%",
+          "sentiment_summary": "News & Social Sentiment (NEUTRAL): Score 0/100 based on 5 headlines.",
+          "debate_synthesis": "Debate Synthesis (BULLISH_CONVICTION): Aggregate Score 32.0/100. Bull Case points: 1. Bear Case points: 0.",
+          "risk_manager_notes": "Risk Check Passed: Action=BUY, Shares=29, Allocated=$9815.34 (9.8% of portfolio), StopLoss=$321.54, Target=$372.31."
+        },
+        "debate_details": {
+          "bull_case": [
+            "Fundamental: Fundamental Assessment (BULLISH): Score 100/100. Attractive P/E ratio of 16.98 -> Undervalued relative to market Strong quarterly revenue growth of 24.2% Healthy profit margin of 54.77%"
+          ],
+          "bear_case": [
+            "No major bearish red flags raised."
+          ],
+          "aggregate_score": 32.0
+        },
+        "market_data_summary": {
+          "rsi_14": 44.5,
+          "sma_50": 348.35,
+          "pe_ratio": 16.98,
+          "data_source": "yfinance fallback engine"
+        }
+      }
+    ],
+    "paperclip_governance": {
+      "max_cost_budget": 0.5,
+      "estimated_actual_cost": 0.025,
+      "budget_status": "WITHIN_LIMITS"
+    }
+  }
+]

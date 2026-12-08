@@ -1,0 +1,16 @@
+# Core Dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# Layer 1: Market Data
+yfinance>=0.2.38
+openbb>=4.1.0; python_version < '3.13'
+requests>=2.31.0
+
+# Layer 2: LLM & Multi-Agent Framework
+openai>=1.12.0
+pydantic>=2.6.0
+
+# Layer 3 / Orchestration
+click>=8.1.0
